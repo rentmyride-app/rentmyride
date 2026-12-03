@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+server/node_modules/
+client/node_modules/
+
+# Environment variables
+.env
+server/.env
+client/.env
+
+# Build outputs
+client/dist/
+
+# Local fallback DB & runtime uploads
+server/data/db.json
+server/uploads/documents/*
+server/uploads/vehicles/*
+!server/uploads/documents/.gitkeep
+!server/uploads/vehicles/.gitkeep
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db

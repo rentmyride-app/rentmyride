@@ -1,0 +1,22 @@
+{
+  "name": "rentmyride",
+  "version": "1.0.0",
+  "description": "RentMyRide - Full-Stack Vehicle Rental Management Platform",
+  "scripts": {
+    "install:all": "npm install --prefix server && npm install --prefix client",
+    "build:prod": "npm install --prefix server && npm install --prefix client && npm run build --prefix client",
+    "start": "npm start --prefix server",
+    "server": "npm start --prefix server",
+    "client": "npm run dev --prefix client",
+    "seed": "npm run seed --prefix server",
+    "test": "npm test --prefix server",
+    "build": "npm run build --prefix client"
+  },
+  "keywords": [
+    "rentmyride",
+    "mern",
+    "vehicle-rental-system"
+  ],
+  "author": "RentMyRide Development Team",
+  "license": "ISC"
+}
